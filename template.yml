@@ -3,8 +3,8 @@
 apiVersion: scaffolder.backstage.io/v1beta3
 kind: Template
 metadata:
-  name: Data as a Product
-  title: DaaP Pipeline Template
+  name: Dummy-check
+  title: Dummy check
   description: Scaffold a Data as a Product project on Databricks using Cookiecutter + Cruft
   tags:
     - daap-accelerator
